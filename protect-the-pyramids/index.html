@@ -53,6 +53,16 @@ footer{border-block-start:1px solid #6d5622;margin-block-start:3rem;padding-bloc
 .g{position:absolute;font-family:Glyphs;color:#f3c64a;opacity:0;pointer-events:none;z-index:-1;transition:opacity 1.8s ease;text-shadow:0 0 8px #f3c64a,0 0 22px #b8860b}
 .g.on{opacity:.75}
 .bar{display:none}
+@media(min-width:901px){
+:root{--s:calc(94vh * 0.500);--w:clamp(600px,50vw,1040px);--x:max(calc(var(--s) * .72),calc((100vw - var(--w) - var(--s)) / 2 + var(--s)))}
+body{font-size:clamp(1.05rem,.5rem + .62vw,1.35rem)}
+html[lang=ar] body{font-size:clamp(1.12rem,.55rem + .66vw,1.45rem)}
+.statue{left:calc(var(--x) - var(--s))}
+.scene{left:calc(var(--x) - var(--s) - 12vh);width:66.7vh;-webkit-mask-image:linear-gradient(90deg,transparent,#000 25%,#000 55%,transparent 88%);mask-image:linear-gradient(90deg,transparent,#000 25%,#000 55%,transparent 88%);background:url(/protect-the-pyramids/bg.jpg) left center/auto 100% no-repeat}
+.wrap{margin-left:var(--x);width:min(var(--w),calc(100vw - var(--x) - 8px))}
+header,main,footer{max-width:none}
+h1{font-size:clamp(1.8rem,2.6vw,3.2rem)}
+}
 @media(max-width:900px){
 .scene{position:absolute;height:74vh;background-size:auto 100%;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
 .statue{position:absolute;bottom:auto;top:0;height:70vh}
@@ -64,7 +74,7 @@ h1{padding-block-start:56vh;text-shadow:0 2px 14px #000,0 0 4px #000}
 </head>
 <body>
 <div class="scene" aria-hidden="true"></div>
-<img class="statue" src="/protect-the-pyramids/ramses.webp" alt="" width="876" height="2400">
+<picture><source media="(min-width:901px)" srcset="/protect-the-pyramids/ramses-full.webp" width="1200" height="2400"><img class="statue" src="/protect-the-pyramids/ramses.webp" alt="" width="876" height="2400"></picture>
 <div class="wrap">
 <header>
 <h1>Meta: stop Instagram rewarding stunts on World Heritage sites</h1>
