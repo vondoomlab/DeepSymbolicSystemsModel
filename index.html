@@ -208,6 +208,10 @@ nav{
   backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);
 }
 .nav-logo{font-family:'DM Mono',monospace;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);}
+.nav-logo{display:flex;align-items:center;gap:.9rem;flex-shrink:0;margin-right:.9rem;}
+.nav-li{display:inline-flex;align-items:center;gap:.4rem;font-size:.6rem;letter-spacing:.08em;text-transform:none;white-space:nowrap;color:rgba(240,234,216,.82);transition:color .25s;}
+.nav-li:hover{color:var(--gold);}
+@media(max-width:700px){.nav-li span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}.nav-li svg{width:20px;height:20px;}}
 .nav-links{display:flex;gap:2rem;font-family:'DM Mono',monospace;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mid);}
 .nav-links a{position:relative;transition:color .25s;padding-bottom:2px;}
 .nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--gold);transition:width .3s ease;}
@@ -737,6 +741,10 @@ footer a:hover{color:var(--gold2);}
         <div class="lang-opt" data-lang="de"><span class="lang-opt-code">DE</span>Deutsch</div>
       </div>
     </div>
+    <a class="nav-li rh" href="https://www.linkedin.com/in/anthony-vondoom" target="_blank" rel="me noopener">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="#4a9be8" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+      <span>Anthony Vondoom - LinkedIn</span>
+    </a>
   </div>
   <div class="nav-links">
     <a href="#framework" data-i18n="nav.framework">Framework</a>
