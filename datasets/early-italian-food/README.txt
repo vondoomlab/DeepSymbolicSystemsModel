@@ -1,6 +1,6 @@
 # How did Italian food begin? (dataset)
 
-Version 1.0, 31 December 2026
+Version 1.0, 2026
 Anthony Vondoom, ORCID 0009-0003-4953-1427
 
 55 dated records of food in what is now Italy, from butchered bison about 590,000 years ago to the tomato and chilli in 1544. 54 rows are about foods. One row is about burials that show who the first farmers were.

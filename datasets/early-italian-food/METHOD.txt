@@ -105,7 +105,7 @@ Each row has one type, the main one. "Bones and shells" includes human bones who
 - Each find with a clear place was put in the present-day region that holds it. Regions are modern and only help with finding places.
 - Finds that cover several sites, or texts that name no region, were left without one.
 - On the map, a region is striped with the colours of all the periods it has finds from. When one period is chosen it has that colour only. Dots sit on the position in the table. Where several share a place they fan out, with thin lines back to it.
-- Positions come from Wikipedia, OpenStreetMap, XRONOS and ISPRA, looked up on 31 December 2026. The position column says whether a dot is at the site, at the nearest named place, at the town, or in the middle of a wider area. Only positions marked at the site should be used for distances.
+- Positions come from Wikipedia, OpenStreetMap, XRONOS and ISPRA, looked up in December 2026. The position column says whether a dot is at the site, at the nearest named place, at the town, or in the middle of a wider area. Only positions marked at the site should be used for distances.
 - Region outlines: ISTAT, via openpolis geojson-italy, CC BY 4.0, simplified. Coastlines: Natural Earth.
 - Finds are linked under one food when they share an ingredient or a kind of dish. This does not show that one became the next.
 

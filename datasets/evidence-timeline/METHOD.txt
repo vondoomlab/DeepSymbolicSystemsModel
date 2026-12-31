@@ -1,0 +1,38 @@
+# Method
+
+This is a selected list of well-known early finds, not a systematic review.
+
+## 1. What is included
+
+- Physical finds and early records: ochre and beads, burials, images, structures, crops and livestock, cities, readable texts and unread signs.
+- Finds from every inhabited continent. Regions with more excavation and more DSSM papers have more rows.
+- Where a site has several dates, the row says which one is used.
+
+## 2. How dates were handled
+
+- Dates follow published work. None were measured or recalculated here.
+- "Years ago" was turned into a sorting year by taking away 2,000.
+- For a range, sort_year is the oldest end. For a minimum age, it is that minimum.
+- These are the earliest dates used for each site, not the moment something began.
+
+## 3. Accepted or debated
+
+A find is marked debated or undeciphered when its date, meaning, maker or status is disputed, or when its signs cannot be read. Whether a find counts as debated is a reading of the sources, and others may decide differently.
+
+## 4. How a stage was given
+
+- Each find is placed by its use, not by its date.
+- basis_for_the_stage names the DSSM papers behind the placing. "Our reading" means no paper places it directly.
+- Older kinds of find tend to sit in the lower stages to begin with, so a match between age and stage shows fit, not proof.
+
+## 5. Limits
+
+- Stone, bone and clay survive; wood, skin and cord rarely do. Gaps can mean lost evidence.
+- Sources range from dating studies to museum, UNESCO and encyclopedia pages. The README says which finds rest on the weaker ones.
+
+## 6. How to repeat it
+
+1. Take the rows and sort them by sort_year.
+2. Check each date against source_link, and against newer studies of the site.
+3. Place each find by use, using the papers named, and compare with proposed_stage.
+4. Change the debated rows or the "our reading" rows and see whether the order still holds.
