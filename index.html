@@ -243,6 +243,8 @@ nav{
 .lang-opt.active{color:var(--gold);}
 .lang-opt-code{width:1.5rem;flex-shrink:0;opacity:.75;}
 @media(max-width:700px){nav{padding:1.2rem 1.4rem;}.nav-links{gap:1rem;font-size:.52rem;}}
+@media(max-width:1220px){nav{flex-wrap:wrap;row-gap:.9rem;}.nav-links{width:100%;overflow-x:auto;scrollbar-width:none;padding-bottom:3px;}.nav-links::-webkit-scrollbar{display:none;}.nav-links a{flex-shrink:0;white-space:nowrap;}}
+@media(max-width:700px){.nav-links{gap:1.3rem;font-size:.64rem;}}
 
 /* ── HERO ── */
 .hero{
@@ -755,6 +757,7 @@ footer a:hover{color:var(--gold2);}
     <a href="#timelines" data-i18n="nav.timelines">Timelines</a>
     <a href="#method" data-i18n="nav.method">Method</a>
     <a href="#papers" data-i18n="nav.papers">Papers</a>
+    <a href="/datasets/" data-i18n="nav.datasets">Datasets</a>
     <a href="#corpus" data-i18n="nav.corpus">Corpus</a>
     <a href="/anthony-vondoom" style="color:rgba(240,234,216,.5)">About the Author</a>
     <a href="https://instagram.com/anthony_vondoom" target="_blank" rel="noopener" class="nav-ig rh" title="Instagram">
@@ -1883,6 +1886,7 @@ const LANGS={
     'nav.timelines':`Timelines`,
     'nav.method':`Method`,
     'nav.papers':`Papers`,
+    'nav.datasets':`Datasets`,
     'nav.corpus':`Corpus`,
     'hero.kicker':`A Framework in Cognitive Archaeology`,
     'hero.sub':`The civilizations at the foundation of the historical record followed the same underlying sequence — long before any pyramid was built, any law was written, or any god was named. The DSSM is the framework that maps that sequence.`,
@@ -2052,6 +2056,7 @@ const LANGS={
     'nav.timelines':`Cronologías`,
     'nav.method':`Método`,
     'nav.papers':`Artículos`,
+    'nav.datasets':`Datos`,
     'nav.corpus':`Corpus`,
     'hero.kicker':`Un marco en arqueología cognitiva`,
     'hero.sub':`Las civilizaciones en los cimientos del registro histórico siguieron la misma secuencia subyacente — mucho antes de que se construyera ninguna pirámide, se escribiera ninguna ley, o se nombrara a ningún dios. El DSSM es el marco que traza esa secuencia.`,
@@ -2221,6 +2226,7 @@ const LANGS={
     'nav.timelines':`Cronologie`,
     'nav.method':`Metodo`,
     'nav.papers':`Articoli`,
+    'nav.datasets':`Dataset`,
     'nav.corpus':`Corpus`,
     'hero.kicker':`Un quadro in archeologia cognitiva`,
     'hero.sub':`Le civiltà alle fondamenta del registro storico hanno seguito la stessa sequenza sottostante — molto prima che venisse costruita una piramide, scritta una legge, o nominato un dio. Il DSSM è il framework che mappa quella sequenza.`,
@@ -2390,6 +2396,7 @@ const LANGS={
     'nav.timelines':`Chronologies`,
     'nav.method':`Méthode`,
     'nav.papers':`Articles`,
+    'nav.datasets':`Données`,
     'nav.corpus':`Corpus`,
     'hero.kicker':`Un cadre en archéologie cognitive`,
     'hero.sub':`Les civilisations aux fondements du dossier historique ont suivi la même séquence sous-jacente — bien avant que la moindre pyramide soit construite, la moindre loi écrite, ou le moindre dieu nommé. Le DSSM est le cadre qui cartographie cette séquence.`,
@@ -2559,6 +2566,7 @@ const LANGS={
     'nav.timelines':`Zeitlinien`,
     'nav.method':`Methode`,
     'nav.papers':`Artikel`,
+    'nav.datasets':`Datensätze`,
     'nav.corpus':`Korpus`,
     'hero.kicker':`Ein Rahmen der kognitiven Archäologie`,
     'hero.sub':`Die Zivilisationen an der Grundlage des historischen Befundes folgten derselben zugrunde liegenden Abfolge — lange bevor eine Pyramide gebaut, ein Gesetz geschrieben oder ein Gott benannt wurde. Das DSSM ist das Rahmenwerk, das diese Abfolge kartiert.`,

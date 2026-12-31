@@ -1,0 +1,130 @@
+# Method
+
+This explains how the 55 records were made, so the work can be repeated and corrected. It is a selected list, not a systematic review.
+
+## 1. Scope
+
+- **Place:** present-day Italy, including its islands. Two studies cover several Italian sites.
+- **Time:** from the oldest butchered animals in the list to 1544, when Mattioli describes the tomato and chilli.
+- **Included:** physical remains of food, traces of food in pots or on tools, food in dated texts, one painting, and one study of the first farmers' burials.
+- **Left out:** early words for dough known only from Greek, Hebrew and Syriac texts written outside Italy, and recipes from the 1600s to the 1800s.
+
+## 2. Where the search was done
+
+- **Studies:** Europe PMC and OpenAlex. The exact search words are in searches.csv. For finds, the first five results from each database were read as title and abstract. For origins, the first two from OpenAlex.
+- **Old texts:** The Latin Library, the University of Giessen's cookbook texts, virgil.org and scans on the Internet Archive. Google Books extracts were used for the 1279 inventory.
+- **Regions with no find:** a second round searched ten regions that were still empty, then used a general web search to reach reports not in the databases.
+- **Rejected:** the elephant remains at Notarchirico, Basilicata, long called a butchery site. A 2024 study found no evidence that people butchered the animal (https://doi.org/10.1016/j.quascirev.2024.108603).
+- **Not logged:** some records came from earlier reading and from following citations, so searches.csv does not lead to every row. Every row has its own source link.
+- **Searched but not in the list:** chestnut and walnut, rice, chicken, and the birds or marmots of Fumane cave. This does not mean there is no evidence for them.
+
+## 3. How a record got in
+
+1. It names a food, or shows who brought farming.
+2. It has a place in Italy and a date or period.
+3. It has a source that can be named and linked.
+4. Where several records of one food were found, the older or clearer one was preferred.
+
+The last step is a judgement, so another person may choose differently.
+
+## 4. How dates were handled
+
+- Dates follow the source named in the row. None were measured or recalculated here.
+- "Years ago" was turned into a sorting year by taking away 2,000. So 32,600 years ago becomes -30600.
+- For a range, sort_year is the oldest end. 1750 to 1450 BCE becomes -1750.
+- A century CE uses its first year, so the 4th century becomes 301. "Late 1st century BCE" is set to -25.
+- Sorting years are for order only. Do not use them for statistics.
+
+## 5. Dated or debated
+
+- **Dated:** the date is accepted in the source used. "Rounded" means it is approximate.
+- **Debated:** either the date or the meaning is open. There are 4: Possible wine in a cave jar (debated: meaning); Lagana with leeks and chickpeas (debated: meaning); Garlic, herbs and cheese on flatbread (debated: date); Layers of lagana with meat and fish (debated: date).
+- Doubt about how well a source was read is not marked as debated. It is in how_checked.
+
+## 6. How much of each source was read
+
+| how_checked | Rows |
+|---|---|
+| Study abstract | 19 |
+| Study, read in part | 12 |
+| Read in the original (Latin) | 7 |
+| Read in the original | 4 |
+| Study page | 3 |
+| Museum page | 1 |
+| University news release on the study | 1 |
+| University project page | 1 |
+| Read in English translation | 1 |
+| Study, read in full text | 1 |
+| Read in the original (Latin, printed edition of 1887) | 1 |
+| Read in Italian translation | 1 |
+| Extract from the producers’ guide | 1 |
+| Extracts from three books | 1 |
+| Read in the original (Italian) | 1 |
+
+"Read in the original" means the old book or document itself, in a printed edition or a digital scan.
+
+## 7. Type of evidence
+
+| evidence_type | Rows |
+|---|---|
+| seeds and grain | 17 |
+| old text | 17 |
+| bones and shells | 8 |
+| traces in pots and tools | 8 |
+| food itself | 2 |
+| painting | 2 |
+| ancient DNA | 1 |
+
+Each row has one type, the main one. "Bones and shells" includes human bones whose chemistry shows diet. "Food itself" means a preserved loaf or stomach contents.
+
+## 8. Eras and origins
+
+- The six eras were set for this page. They are uneven in length and are not a standard scheme.
+- An origin was added only where a source was found for it. Foods without one are left without one.
+- food_origins.csv gives where a food was first farmed, or how it reached Italy, as the source puts it.
+- Where a food started and how it reached Italy are kept apart. A route is given only where a source supports it, and "probably" marks a likely route that is not proven for that site. "Adopted by the Romans" is used for lemon, which its study describes as a luxury of the Roman elite.
+- "Made in Italy" marks a dish or product that a source ties to an Italian place, or that is first recorded in Italy in this list. It does not mean nobody made it elsewhere.
+- Watermelon is listed under origins only. The study used here says Latin writers already knew it, so it is not presented as a medieval arrival.
+
+## 9. Original texts
+
+- Latin and Italian passages were copied from the editions named in original_texts.csv and compared with them letter by letter. Lines left out are marked […].
+- Three medieval recipes, one from Liber de coquina and two from Maestro Martino, were read in modern editions. The table gives an English translation and a link to the original text.
+- The passages from printed books of 1544 to 1912 were compared with photographs of the pages. In those from 1544, u, v and & are written in the modern way. The macaroni phrase of 1279 comes from books that quote it.
+- The translations were made for this dataset.
+
+## 10. Dishes
+
+- A dish is a chain of records in date order. Each step is a find or a later record with its own source.
+- A step is added only when a record shows the ingredient, the word or the method. Steps without a record are named as missing.
+- An older record is not proof that one dish turned into another.
+- "Made in Italy" on a dish means that its parts are recorded together, or its method or name is recorded, in Italy.
+
+## 11. Regions and the map
+
+- Each find with a clear place was put in the present-day region that holds it. Regions are modern and only help with finding places.
+- Finds that cover several sites, or texts that name no region, were left without one.
+- On the map, a region is striped with the colours of all the periods it has finds from. When one period is chosen it has that colour only. Dots sit on the position in the table. Where several share a place they fan out, with thin lines back to it.
+- Positions come from Wikipedia, OpenStreetMap, XRONOS and ISPRA, looked up on 31 December 2026. The position column says whether a dot is at the site, at the nearest named place, at the town, or in the middle of a wider area. Only positions marked at the site should be used for distances.
+- Region outlines: ISTAT, via openpolis geojson-italy, CC BY 4.0, simplified. Coastlines: Natural Earth.
+- Finds are linked under one food when they share an ingredient or a kind of dish. This does not show that one became the next.
+
+## 12. Known weak points
+
+- **Possible wine, Monte Kronio:** rests on a university news release about the study.
+- **Macaroni inventory, 1279:** seen only as extracts from three books, which differ on the day and the spelling. Its link opens a book search.
+- **Parmesan, 1254:** rests on the producers' own guide.
+- **Beans, 1750 BCE:** older ones probably exist but were not confirmed.
+- **Friuli:** the crops at Sammardenchia come from a regional paper of 1994. The date range comes from a search extract, not from that paper.
+- **Sa Osa, Sardinia:** one source calls the well Late Bronze Age and another dates it to about 1400 BCE.
+- **Mantua, Lombardy:** the date range is that of the periods named in the study, not of each burial.
+- **Study-based rows:** most rest on abstracts, so details in the full papers may change them.
+- **Origins:** nearly all rest on abstracts.
+
+## 13. How to repeat it
+
+1. Run the searches in searches.csv in the named databases and read the first results. Results change as databases grow.
+2. Open the link in each row of early_italian_food_finds.csv. Compare the place, date and claim with the source.
+3. Apply the rules in sections 3 to 5.
+4. Sort by sort_year, group by era and colour by era. Draw each find in its region.
+5. Note any row you would change, with the source for the change.
