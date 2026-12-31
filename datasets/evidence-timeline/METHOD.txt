@@ -28,6 +28,7 @@ A find is marked debated or undeciphered when its date, meaning, maker or status
 ## 5. Limits
 
 - Stone, bone and clay survive; wood, skin and cord rarely do. Gaps can mean lost evidence.
+- The Indus weights and seals have two rows, for first use at Harappa and for use across the region, because these are different moments. A count of separate finds should treat them as one.
 - Sources range from dating studies to museum, UNESCO and encyclopedia pages. The README says which finds rest on the weaker ones.
 
 ## 6. How to repeat it
