@@ -16,4 +16,6 @@ Where the Ramayana was told, where its story is set, how it travelled, and how t
 
 All files are UTF-8. Tellings 1 to 30 come from the book The Ramayana: The Paper Trail Behind the World's Most Retold Epic (2026). Tellings 31 to 50, story places 14 to 19, routes 5 to 8, most of the temples and theatre, and three of the plot questions come from other published sources, named in each row. Outlines and rivers: Natural Earth, public domain. Point positions come from Wikipedia, OpenStreetMap, Hello Angkor and an excavation report, as the column coordinates_from says.
 
-The licence is in LICENSE.txt. Please cite the sources named in each row as well as this dataset.
+The licence is in LICENSE.txt. Please cite the sources named in each row as well as this dataset:
+
+> Vondoom, A. (2027). How the Ramayana crossed Asia. Dataset. https://doi.org/10.5281/zenodo.25867522. CC BY-NC 4.0.
