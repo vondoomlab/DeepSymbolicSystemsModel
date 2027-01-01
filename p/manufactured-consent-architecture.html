@@ -83,6 +83,10 @@ h1{font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:normal;line-height:1.22;lett
 .download-link:hover{background:rgba(201,168,76,.22);color:#f0d060}
 .corpus-link{margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(201,168,76,.1);font-size:.82rem;color:rgba(240,234,216,.45);line-height:1.7}
 footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:center;font-size:.65rem;color:rgba(240,234,216,.3);letter-spacing:.05em;font-family:'Courier New',monospace}
+.pdf-viewer{margin-top:2.8rem;border:1px solid rgba(201,168,76,.18);overflow:hidden}
+.pdf-viewer iframe{display:block;width:100%;height:720px;border:none;background:#fff}
+.pdf-note{display:none;font-size:.76rem;color:rgba(240,234,216,.38);font-family:'Courier New',monospace;padding:.6rem 0}
+@media(max-width:600px){.pdf-viewer iframe{height:480px}.pdf-note{display:block}}
 </style>
 <meta property="og:image" content="https://dssm.academy/img/og/manufactured-consent-architecture.jpg"/>
 <meta property="og:image:secure_url" content="https://dssm.academy/img/og/manufactured-consent-architecture.jpg"/>
@@ -114,6 +118,10 @@ footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:c
   </div>
   <a class="doi-link" href="https://doi.org/10.6084/m9.figshare.32229336" target="_blank" rel="noopener">↗ View on publisher site · doi:10.6084/m9.figshare.32229336</a><br/>
   <a class="download-link" href="https://dssm.academy/papers/58_manufactured_consent_architecture.docx" download>↓ Download paper (DOCX · Free)</a>
+  <div class="pdf-viewer">
+    <iframe src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fdssm.academy%2Fpapers%2F58_manufactured_consent_architecture.docx" title="Manufactured Consent Architecture" loading="lazy"></iframe>
+  </div>
+  <p class="pdf-note">Document viewer may not display on some mobile browsers &mdash; use the download link above.</p>
 <!-- abs -->
 <section class="abs"><h2>Abstract</h2>
 <p>On March 24, 2026, NETJERU Cycle 2 (Paper 44: When the Substrate Breaks, DOI: 10.5281/zenodo.19207064 ) identified five concurrent domains of symbolic coordination failure and issued forward watch conditions under Section 10.3. Forty-six days later, two of those conditions have been confirmed by documented events, reaching the threshold that Paper 44 defined as indicative of window compression. This paper proceeds in three stages, with explicit evidentiary discipline at each stage.</p>

@@ -64,6 +64,10 @@ h1{font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:normal;line-height:1.22;lett
 .download-link:hover{background:rgba(201,168,76,.22);color:#f0d060}
 .corpus-link{margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(201,168,76,.1);font-size:.82rem;color:rgba(240,234,216,.45);line-height:1.7}
 footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:center;font-size:.65rem;color:rgba(240,234,216,.3);letter-spacing:.05em;font-family:'Courier New',monospace}
+.pdf-viewer{margin-top:2.8rem;border:1px solid rgba(201,168,76,.18);overflow:hidden}
+.pdf-viewer iframe{display:block;width:100%;height:720px;border:none;background:#fff}
+.pdf-note{display:none;font-size:.76rem;color:rgba(240,234,216,.38);font-family:'Courier New',monospace;padding:.6rem 0}
+@media(max-width:600px){.pdf-viewer iframe{height:480px}.pdf-note{display:block}}
 </style>
 <meta property="og:image" content="https://dssm.academy/img/og/geometric-inevitability-and-the-numerology-trap.jpg"/>
 <meta property="og:image:secure_url" content="https://dssm.academy/img/og/geometric-inevitability-and-the-numerology-trap.jpg"/>
@@ -95,6 +99,10 @@ footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:c
   </div>
   <a class="doi-link" href="https://doi.org/10.6084/m9.figshare.32956922" target="_blank" rel="noopener">↗ View on publisher site · doi:10.6084/m9.figshare.32956922</a><br/>
   <a class="download-link" href="https://dssm.academy/papers/101_Geometric_Inevitability_Numerology_Trap.docx" download>↓ Download paper (DOCX · Free)</a>
+  <div class="pdf-viewer">
+    <iframe src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fdssm.academy%2Fpapers%2F101_Geometric_Inevitability_Numerology_Trap.docx" title="Geometric Inevitability and the Numerology Trap" loading="lazy"></iframe>
+  </div>
+  <p class="pdf-note">Document viewer may not display on some mobile browsers &mdash; use the download link above.</p>
 <!-- abs -->
 <section class="abs"><h2>Abstract</h2>
 <p>Popular claims that ancient and classical monuments — most prominently the Great Pyramid of Giza — deliberately encode cosmic constants such as π, φ, Earth's radius, or the speed of light are widespread in both legacy pyramidology and contemporary AI-generated media. This paper tests the underlying methodology of such claims directly. Using independently surveyed physical measurements for the Great Pyramid of Giza (N=29), the Colosseum (N=27), the Eiffel Tower (N=31), and Chartres Cathedral (N=14) — with derived quantities and rough estimates excluded to avoid inflating apparent matches through non-independence — an exhaustive combinatorial search was run against fourteen commonly cited cosmic constants. Real structures produced hit rates statistically indistinguishable from chance under two independent null models: a range-matched parametric (log-uniform) null (z = 0.68-1.19 across all four structures) and a nonparametric bootstrap null resampled from the pooled real measurements themselves (z = 0.18-0.55). This demonstrates that apparent numerical "encodings" are a predictable artifact of combinatorial search across any sufficiently measured structure, not evidence of intentional design. The paper separates this noise from Giza's one genuine, non-search-derived geometric relationship — the near-φ ratio (0.033% deviation) arising directly from its independently measured slope angle — and situates this distinction within evidence for real Late Paleolithic and Predynastic Egyptian astronomical and cognitive capacity (Nabta Playa, c. 6100-4800 BCE), arguing that documented cognitive preconditions make sophisticated, intentional geometry and cardinal alignment at Giza plausible without requiring deliberate cosmic-constant encoding to explain either the pyramid's precision or its aesthetic ratios.</p>

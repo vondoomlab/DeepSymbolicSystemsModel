@@ -83,6 +83,10 @@ h1{font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:normal;line-height:1.22;lett
 .download-link:hover{background:rgba(201,168,76,.22);color:#f0d060}
 .corpus-link{margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(201,168,76,.1);font-size:.82rem;color:rgba(240,234,216,.45);line-height:1.7}
 footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:center;font-size:.65rem;color:rgba(240,234,216,.3);letter-spacing:.05em;font-family:'Courier New',monospace}
+.pdf-viewer{margin-top:2.8rem;border:1px solid rgba(201,168,76,.18);overflow:hidden}
+.pdf-viewer iframe{display:block;width:100%;height:720px;border:none;background:#fff}
+.pdf-note{display:none;font-size:.76rem;color:rgba(240,234,216,.38);font-family:'Courier New',monospace;padding:.6rem 0}
+@media(max-width:600px){.pdf-viewer iframe{height:480px}.pdf-note{display:block}}
 </style>
 <meta property="og:image" content="https://dssm.academy/img/og/the-council-validation-paper.jpg"/>
 <meta property="og:image:secure_url" content="https://dssm.academy/img/og/the-council-validation-paper.jpg"/>
@@ -114,6 +118,10 @@ footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:c
   </div>
   
   <a class="download-link" href="https://dssm.academy/papers/49%20Council_Validation_Paper.docx" download>↓ Download paper (DOCX · Free)</a>
+  <div class="pdf-viewer">
+    <iframe src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fdssm.academy%2Fpapers%2F49%20Council_Validation_Paper.docx" title="The Council: Validation Paper" loading="lazy"></iframe>
+  </div>
+  <p class="pdf-note">Document viewer may not display on some mobile browsers &mdash; use the download link above.</p>
 <!-- abs -->
 <section class="abs"><h2>Abstract</h2>
 <p>The Council is a directed multi-agent intelligence system that performs topic-specific deep analysis on defined geopolitical scenarios, operating as the operational complement to NETJERU's ambient structural monitoring. Where NETJERU identifies civilizational-scale stress patterns across the full signal environment, The Council deploys against specific analytical questions at operational resolution: what is happening, who holds leverage, what are the decision windows, what interventions remain available. This paper presents empirical validation of The Council across six operational cycles run between 25 March and 3 April 2026, covering three distinct topic clusters: the 2026 Gulf War financial stress framing (Cycles 1 and 4), the US-Israel-Iran active kinetic campaign (Cycle 2), the US-China-Taiwan stable fragmentation scenario (Cycle 3), and the Gulf War Week Five and multi-front assessments (Cycles 5 and 6). The validation demonstrates that The Council produces consistent structured output including threat level and Anubis confidence assessment, DSSM dimensional scoring, Set-challenged signal inventories, Osiris historical analogues with Ra amendments, tiered risk assessments ordered by consequence irreversibility, actor leverage tables, operationally-specific prescriptions with timelines, and explicit falsifiability conditions. Key findings include the consistent identification of AI mis-attribution as Risk 1 across all kinetic conflict cycles on irreversibility grounds rather than probability grounds; the Suez inversion finding across Cycles 1-2 as the corpus's highest-confidence analytical result; and the Anubis confidence mechanism correctly maintaining 61% across live kinetic cycles while flagging 41% in Cycle 4 when the Osiris retrieval pipeline degraded. Identified limitations include a scoring scale inconsistency across the six cycles and incomplete cross-referencing with concurrent NETJERU cycle outputs.</p>

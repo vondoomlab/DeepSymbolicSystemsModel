@@ -64,6 +64,10 @@ h1{font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:normal;line-height:1.22;lett
 .download-link:hover{background:rgba(201,168,76,.22);color:#f0d060}
 .corpus-link{margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(201,168,76,.1);font-size:.82rem;color:rgba(240,234,216,.45);line-height:1.7}
 footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:center;font-size:.65rem;color:rgba(240,234,216,.3);letter-spacing:.05em;font-family:'Courier New',monospace}
+.pdf-viewer{margin-top:2.8rem;border:1px solid rgba(201,168,76,.18);overflow:hidden}
+.pdf-viewer iframe{display:block;width:100%;height:720px;border:none;background:#fff}
+.pdf-note{display:none;font-size:.76rem;color:rgba(240,234,216,.38);font-family:'Courier New',monospace;padding:.6rem 0}
+@media(max-width:600px){.pdf-viewer iframe{height:480px}.pdf-note{display:block}}
 </style>
 <meta property="og:image" content="https://dssm.academy/img/og/before-the-flood.jpg"/>
 <meta property="og:image:secure_url" content="https://dssm.academy/img/og/before-the-flood.jpg"/>
@@ -95,6 +99,10 @@ footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:c
   </div>
   <a class="doi-link" href="https://doi.org/10.6084/m9.figshare.32837255" target="_blank" rel="noopener">↗ View on publisher site · doi:10.6084/m9.figshare.32837255</a><br/>
   <a class="download-link" href="https://dssm.academy/papers/98_Before_The_Flood.docx" download>↓ Download paper (DOCX · Free)</a>
+  <div class="pdf-viewer">
+    <iframe src="https://docs.google.com/viewer?url=https://dssm.academy/previews/before-the-flood.pdf&embedded=true" title="Before the Flood" loading="lazy"></iframe>
+  </div>
+  <p class="pdf-note">Document viewer may not display on some mobile browsers &mdash; use the download link above.</p>
 <!-- abs -->
 <section class="abs"><h2>From the introduction</h2>
 <p>Before the Younger Dryas inundation of approximately 11,700 BCE, a coastal knowledge corridor connected Indian Ocean populations to Pacific and South American populations. That corridor was destroyed by rising seas. The civilizations built on its coastal waypoints went underwater. But the knowledge encoded in those civilizations did not die — it had already been stabilized through ritual, ceremony, navigational memory, and symbolic practice across multiple generations.</p>

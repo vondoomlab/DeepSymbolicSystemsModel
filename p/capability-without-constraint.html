@@ -64,6 +64,10 @@ h1{font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:normal;line-height:1.22;lett
 .download-link:hover{background:rgba(201,168,76,.22);color:#f0d060}
 .corpus-link{margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(201,168,76,.1);font-size:.82rem;color:rgba(240,234,216,.45);line-height:1.7}
 footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:center;font-size:.65rem;color:rgba(240,234,216,.3);letter-spacing:.05em;font-family:'Courier New',monospace}
+.pdf-viewer{margin-top:2.8rem;border:1px solid rgba(201,168,76,.18);overflow:hidden}
+.pdf-viewer iframe{display:block;width:100%;height:720px;border:none;background:#fff}
+.pdf-note{display:none;font-size:.76rem;color:rgba(240,234,216,.38);font-family:'Courier New',monospace;padding:.6rem 0}
+@media(max-width:600px){.pdf-viewer iframe{height:480px}.pdf-note{display:block}}
 </style>
 <meta property="og:image" content="https://dssm.academy/img/og/capability-without-constraint.jpg"/>
 <meta property="og:image:secure_url" content="https://dssm.academy/img/og/capability-without-constraint.jpg"/>
@@ -95,6 +99,10 @@ footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:c
   </div>
   <a class="doi-link" href="https://doi.org/10.6084/m9.figshare.32677881" target="_blank" rel="noopener">↗ View on publisher site · doi:10.6084/m9.figshare.32677881</a><br/>
   <a class="download-link" href="https://dssm.academy/papers/91_Capability_Without_Constraint.docx" download>↓ Download paper (DOCX · Free)</a>
+  <div class="pdf-viewer">
+    <iframe src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fdssm.academy%2Fpapers%2F91_Capability_Without_Constraint.docx" title="Capability Without Constraint" loading="lazy"></iframe>
+  </div>
+  <p class="pdf-note">Document viewer may not display on some mobile browsers &mdash; use the download link above.</p>
 <!-- abs -->
 <section class="abs"><h2>Abstract</h2>
 <p>The rapid development of artificial intelligence capabilities presents governance institutions with a structural challenge that existing frameworks were not designed to address. The same capability architecture enabling beneficial applications in medicine, climate science, education, and research can, without constraint, be redirected toward autonomous lethal systems or the acceleration of biological weapons development. This paper argues, through application of the Deep Symbolic Systems Model (DSSM) and by reference to the historical precedent of nuclear technology governance, that the response of unilateral restriction — excluding constrained actors from sensitive deployment contexts without developing comprehensive governance frameworks — reproduces the early nuclear proliferation pattern under structurally less favourable conditions. The analysis uses the publicly documented conflict between Anthropic and the United States Department of Defense (2025-2026) as a concrete case study, not to evaluate the conduct of any party, but to illustrate the structural dynamics the DSSM framework predicts. The paper concludes with a constructive governance proposal grounded in verified constraint architecture and international collaborative frameworks. The concern that motivates restriction is legitimate; the mechanism of restriction alone is not adequate to address it.</p>

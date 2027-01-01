@@ -83,6 +83,10 @@ h1{font-size:clamp(1.4rem,3.5vw,2.2rem);font-weight:normal;line-height:1.22;lett
 .download-link:hover{background:rgba(201,168,76,.22);color:#f0d060}
 .corpus-link{margin-top:3rem;padding-top:2rem;border-top:1px solid rgba(201,168,76,.1);font-size:.82rem;color:rgba(240,234,216,.45);line-height:1.7}
 footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:center;font-size:.65rem;color:rgba(240,234,216,.3);letter-spacing:.05em;font-family:'Courier New',monospace}
+.pdf-viewer{margin-top:2.8rem;border:1px solid rgba(201,168,76,.18);overflow:hidden}
+.pdf-viewer iframe{display:block;width:100%;height:720px;border:none;background:#fff}
+.pdf-note{display:none;font-size:.76rem;color:rgba(240,234,216,.38);font-family:'Courier New',monospace;padding:.6rem 0}
+@media(max-width:600px){.pdf-viewer iframe{height:480px}.pdf-note{display:block}}
 </style>
 <meta property="og:image" content="https://dssm.academy/img/og/the-world-as-fossilized-power.jpg"/>
 <meta property="og:image:secure_url" content="https://dssm.academy/img/og/the-world-as-fossilized-power.jpg"/>
@@ -114,6 +118,10 @@ footer{border-top:1px solid rgba(201,168,76,.1);padding:1.5rem 2rem;text-align:c
   </div>
   
   <a class="download-link" href="https://dssm.academy/papers/40%20The%20World%20as%20Fossilized%20Power.docx" download>↓ Download paper (DOCX · Free)</a>
+  <div class="pdf-viewer">
+    <iframe src="https://view.officeapps.live.com/op/embed.aspx?src=https%3A%2F%2Fdssm.academy%2Fpapers%2F40%20The%20World%20as%20Fossilized%20Power.docx" title="The World as Fossilized Power" loading="lazy"></iframe>
+  </div>
+  <p class="pdf-note">Document viewer may not display on some mobile browsers &mdash; use the download link above.</p>
 <!-- abs -->
 <section class="abs"><h2>Abstract</h2>
 <p>The Deep Symbolic Systems Model holds that civilization advances not through episodic genius or moral choice, but through the recursive stabilization of embodied practices into durable material forms, institutions, and protocols. Technologies, laws, empires, and wars are fossilized rituals — compressed behavioral scripts that become materially encoded and intergenerationally enforced.</p>
