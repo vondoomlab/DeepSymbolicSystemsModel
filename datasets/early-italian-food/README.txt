@@ -82,7 +82,7 @@ The licence covers the selection of records, the descriptions, the dish steps, t
 
 Credit line:
 
-> Vondoom, A. (2026). How did Italian food begin? Dataset. https://dssm.academy/early-italian-food/. CC BY-NC 4.0.
+> Vondoom, A. (2027). How did Italian food begin? Dataset. https://doi.org/10.5281/zenodo.25867334. CC BY-NC 4.0.
 
 These parts are not covered and keep their own terms:
 
