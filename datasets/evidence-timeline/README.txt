@@ -3,8 +3,13 @@
 Version 1.0, 2026
 Anthony Vondoom, ORCID 0009-0003-4953-1427
 Interactive page: https://dssm.academy/evidence-timeline/
+DOI: https://doi.org/10.5281/zenodo.25868007
 
 105 dated finds from every inhabited continent, from 176,500 years ago to 1500 CE: marks, beads, burials, monuments, crops, cities and records. 78 are marked accepted and 27 are marked debated or undeciphered.
+
+## Credit
+
+> Vondoom, A. (2027). What did people leave behind, and when? Dataset. https://doi.org/10.5281/zenodo.25868007. CC BY-NC 4.0.
 
 ## Files
 

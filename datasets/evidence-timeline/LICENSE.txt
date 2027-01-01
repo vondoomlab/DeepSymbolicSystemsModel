@@ -10,4 +10,4 @@ Free to use, share and adapt for non-commercial purposes, with credit. Selling i
 The licence covers the selection of finds, the notes, the stage placings and the layout of the table and infographic. The discoveries and dates belong to the researchers who published them. Please cite them as well.
 
 Credit line:
-Vondoom, A. (2026). What did people leave behind, and when? Dataset. https://dssm.academy/evidence-timeline/. CC BY-NC 4.0.
+Vondoom, A. (2027). What did people leave behind, and when? Dataset. https://doi.org/10.5281/zenodo.25868007. CC BY-NC 4.0.
